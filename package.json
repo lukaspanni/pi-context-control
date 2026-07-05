@@ -1,6 +1,6 @@
 {
   "name": "pi-context-control",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pi extension for session-local skill and extension-tool toggles.",
   "type": "module",
   "license": "MIT",
